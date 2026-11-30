@@ -1,83 +1,83 @@
 {
   "build": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "generator": "scripts/daily-generate.mjs",
     "version": 2,
     "source": "deterministic daily generation (no external APIs)"
   },
   "npcs": [
     {
-      "id": "npc-2026-11-29-0",
-      "name": "Silas Lindqvist",
-      "role": "child",
-      "personality": "coldly rational",
+      "id": "npc-2026-11-30-0",
+      "name": "Wren Cruz",
+      "role": "cultist",
+      "personality": "fatalistic",
       "fears": [
-        "the dark",
-        "the sound of breathing"
+        "their own reflection",
+        "mirrors"
+      ],
+      "secret": "knows a hidden route through the maintenance tunnels",
+      "traits": [
+        "observant",
+        "fast"
+      ],
+      "spawnHint": "Garden of False Dawn"
+    },
+    {
+      "id": "npc-2026-11-30-1",
+      "name": "Marcus Nakamura",
+      "role": "survivor",
+      "personality": "paranoid but kind",
+      "fears": [
+        "their own reflection",
+        "being forgotten"
       ],
       "secret": "made a deal with the entity in the Heart",
       "traits": [
-        "quiet",
-        "resilient"
-      ],
-      "spawnHint": "Memory Vault"
-    },
-    {
-      "id": "npc-2026-11-29-1",
-      "name": "Wren Nakamura",
-      "role": "cultist",
-      "personality": "obsessive",
-      "fears": [
-        "mirrors",
-        "being forgotten"
-      ],
-      "secret": "has the key to the east wing barricade",
-      "traits": [
-        "quiet",
-        "fast"
+        "fast",
+        "lucky"
       ],
       "spawnHint": "Quarantine Ring"
     },
     {
-      "id": "npc-2026-11-29-2",
-      "name": "Ivy Lindqvist",
-      "role": "informant",
-      "personality": "coldly rational",
+      "id": "npc-2026-11-30-2",
+      "name": "Elias Cruz",
+      "role": "cultist",
+      "personality": "obsessive",
       "fears": [
-        "water",
-        "the dark"
+        "their own reflection",
+        "being forgotten"
       ],
-      "secret": "knows a hidden route through the maintenance tunnels",
+      "secret": "made a deal with the entity in the Heart",
       "traits": [
-        "brave",
-        "fast"
+        "observant",
+        "resilient"
       ],
-      "spawnHint": "Flooded Sublevel"
+      "spawnHint": "Old Boiler Room"
     }
   ],
   "locations": [
     {
-      "id": "loc-2026-11-29-0",
-      "name": "The Whispering Stairwell",
-      "atmosphere": "Emergency lights pulse like a slow heartbeat; the walls sweat condensation that never dries.",
+      "id": "loc-2026-11-30-0",
+      "name": "Containment Mezzanine",
+      "atmosphere": "The temperature drops sharply. Your breath fogs. Something in the dark breathes with you.",
       "hazards": [
         "the Ancient One patrols this ring every few minutes",
-        "collapsing floor sections (slow movement required)"
+        "biohazard mist (health drain without a filter)"
       ]
     },
     {
-      "id": "loc-2026-11-29-1",
-      "name": "Memory Vault",
-      "atmosphere": "Every surface is covered in thin scratches — all at exactly eye height.",
+      "id": "loc-2026-11-30-1",
+      "name": "Garden of False Dawn",
+      "atmosphere": "Emergency lights pulse like a slow heartbeat; the walls sweat condensation that never dries.",
       "hazards": [
-        "collapsing floor sections (slow movement required)",
-        "the Ancient One patrols this ring every few minutes"
+        "mimic zones: voices here are not who they claim to be",
+        "residual temporal discharge (sanity drains near the walls)"
       ]
     },
     {
-      "id": "loc-2026-11-29-2",
-      "name": "Flooded Sublevel",
-      "atmosphere": "A low drone vibrates through the floor. The air tastes of copper and old rain.",
+      "id": "loc-2026-11-30-2",
+      "name": "Observation Ward B",
+      "atmosphere": "Every surface is covered in thin scratches — all at exactly eye height.",
       "hazards": [
         "mimic zones: voices here are not who they claim to be",
         "collapsing floor sections (slow movement required)"
@@ -86,10 +86,10 @@
   ],
   "dialogue": [
     "\"It wears faces. If you see someone you lost — run.\"",
-    "\"If you hear your own voice calling from the vents, do not answer it.\"",
     "\"The Heart isn't the source. It's the wound. Something else did the cutting.\"",
-    "\"Day 52. The lights went out at 3:04 and never came back properly.\""
+    "\"You shouldn't have come back here. It remembers you now.\"",
+    "\"The doors only lock from the inside. Think about what that means.\""
   ],
-  "alienBehavior": "K'Thaal update: hunts by sound tonight — sprinting is suicide.",
-  "storyBranch": "The entity leaves a gift outside the safe room: a photograph of you, taken from behind, tonight."
+  "alienBehavior": "K'Thaal update: abandons chases after 20 seconds unless you look back.",
+  "storyBranch": "A power fluctuation reveals a corridor that isn't on any map. It smells of your childhood home."
 }
