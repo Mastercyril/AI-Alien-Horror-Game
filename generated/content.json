@@ -1,95 +1,95 @@
 {
   "build": {
-    "date": "2026-11-30",
+    "date": "2026-12-02",
     "generator": "scripts/daily-generate.mjs",
     "version": 2,
     "source": "deterministic daily generation (no external APIs)"
   },
   "npcs": [
     {
-      "id": "npc-2026-11-30-0",
-      "name": "Wren Cruz",
-      "role": "cultist",
-      "personality": "fatalistic",
+      "id": "npc-2026-12-02-0",
+      "name": "Elias Lindqvist",
+      "role": "scientist",
+      "personality": "unnervingly calm",
       "fears": [
-        "their own reflection",
-        "mirrors"
+        "the dark",
+        "water"
       ],
       "secret": "knows a hidden route through the maintenance tunnels",
       "traits": [
         "observant",
-        "fast"
-      ],
-      "spawnHint": "Garden of False Dawn"
-    },
-    {
-      "id": "npc-2026-11-30-1",
-      "name": "Marcus Nakamura",
-      "role": "survivor",
-      "personality": "paranoid but kind",
-      "fears": [
-        "their own reflection",
-        "being forgotten"
-      ],
-      "secret": "made a deal with the entity in the Heart",
-      "traits": [
-        "fast",
         "lucky"
       ],
-      "spawnHint": "Quarantine Ring"
+      "spawnHint": "Old Boiler Room"
     },
     {
-      "id": "npc-2026-11-30-2",
-      "name": "Elias Cruz",
-      "role": "cultist",
-      "personality": "obsessive",
+      "id": "npc-2026-12-02-1",
+      "name": "Ivy Reyes",
+      "role": "informant",
+      "personality": "sarcastic under pressure",
       "fears": [
-        "their own reflection",
+        "enclosed spaces",
+        "the whispers in the vents"
+      ],
+      "secret": "saw the Ancient One imitate a colleague",
+      "traits": [
+        "quiet",
+        "observant"
+      ],
+      "spawnHint": "Observation Ward B"
+    },
+    {
+      "id": "npc-2026-12-02-2",
+      "name": "June Voss",
+      "role": "guard",
+      "personality": "devout",
+      "fears": [
+        "water",
         "being forgotten"
       ],
-      "secret": "made a deal with the entity in the Heart",
+      "secret": "saw the Ancient One imitate a colleague",
       "traits": [
-        "observant",
-        "resilient"
+        "brave",
+        "lucky"
       ],
-      "spawnHint": "Old Boiler Room"
+      "spawnHint": "Memory Vault"
     }
   ],
   "locations": [
     {
-      "id": "loc-2026-11-30-0",
-      "name": "Containment Mezzanine",
+      "id": "loc-2026-12-02-0",
+      "name": "Flooded Sublevel",
       "atmosphere": "The temperature drops sharply. Your breath fogs. Something in the dark breathes with you.",
       "hazards": [
-        "the Ancient One patrols this ring every few minutes",
+        "collapsing floor sections (slow movement required)",
+        "unstable lighting — the dark comes without warning"
+      ]
+    },
+    {
+      "id": "loc-2026-12-02-1",
+      "name": "Chapel of Static",
+      "atmosphere": "Bioluminescent mold traces the ceiling in patterns that almost form words.",
+      "hazards": [
+        "residual temporal discharge (sanity drains near the walls)",
         "biohazard mist (health drain without a filter)"
       ]
     },
     {
-      "id": "loc-2026-11-30-1",
-      "name": "Garden of False Dawn",
-      "atmosphere": "Emergency lights pulse like a slow heartbeat; the walls sweat condensation that never dries.",
+      "id": "loc-2026-12-02-2",
+      "name": "Old Boiler Room",
+      "atmosphere": "Dust hangs motionless in the air, refusing to settle, as if time here has stopped.",
       "hazards": [
-        "mimic zones: voices here are not who they claim to be",
-        "residual temporal discharge (sanity drains near the walls)"
-      ]
-    },
-    {
-      "id": "loc-2026-11-30-2",
-      "name": "Observation Ward B",
-      "atmosphere": "Every surface is covered in thin scratches — all at exactly eye height.",
-      "hazards": [
-        "mimic zones: voices here are not who they claim to be",
-        "collapsing floor sections (slow movement required)"
+        "the Ancient One patrols this ring every few minutes",
+        "unstable lighting — the dark comes without warning"
       ]
     }
   ],
   "dialogue": [
-    "\"It wears faces. If you see someone you lost — run.\"",
-    "\"The Heart isn't the source. It's the wound. Something else did the cutting.\"",
     "\"You shouldn't have come back here. It remembers you now.\"",
-    "\"The doors only lock from the inside. Think about what that means.\""
+    "\"Day 52. The lights went out at 3:04 and never came back properly.\"",
+    "\"If you hear your own voice calling from the vents, do not answer it.\"",
+    "\"The Heart isn't the source. It's the wound. Something else did the cutting.\""
   ],
-  "alienBehavior": "K'Thaal update: abandons chases after 20 seconds unless you look back.",
-  "storyBranch": "A power fluctuation reveals a corridor that isn't on any map. It smells of your childhood home."
+  "alienBehavior": "K'Thaal update: hunts by sound tonight — sprinting is suicide.",
+  "storyBranch": "A survivor offers you a working radio — if you'll retrieve a locket from the Flooded Sublevel."
 }
