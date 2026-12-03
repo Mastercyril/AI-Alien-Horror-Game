@@ -1,95 +1,95 @@
 {
   "build": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "generator": "scripts/daily-generate.mjs",
     "version": 2,
     "source": "deterministic daily generation (no external APIs)"
   },
   "npcs": [
     {
-      "id": "npc-2026-12-02-0",
-      "name": "Elias Lindqvist",
-      "role": "scientist",
-      "personality": "unnervingly calm",
+      "id": "npc-2026-12-03-0",
+      "name": "Tobias Voss",
+      "role": "medic",
+      "personality": "devout",
       "fears": [
-        "the dark",
+        "enclosed spaces",
         "water"
       ],
       "secret": "knows a hidden route through the maintenance tunnels",
       "traits": [
         "observant",
-        "lucky"
+        "quiet"
       ],
-      "spawnHint": "Old Boiler Room"
+      "spawnHint": "The Whispering Stairwell"
     },
     {
-      "id": "npc-2026-12-02-1",
-      "name": "Ivy Reyes",
-      "role": "informant",
-      "personality": "sarcastic under pressure",
-      "fears": [
-        "enclosed spaces",
-        "the whispers in the vents"
-      ],
-      "secret": "saw the Ancient One imitate a colleague",
-      "traits": [
-        "quiet",
-        "observant"
-      ],
-      "spawnHint": "Observation Ward B"
-    },
-    {
-      "id": "npc-2026-12-02-2",
-      "name": "June Voss",
-      "role": "guard",
+      "id": "npc-2026-12-03-1",
+      "name": "Silas Cruz",
+      "role": "cultist",
       "personality": "devout",
       "fears": [
-        "water",
-        "being forgotten"
+        "enclosed spaces",
+        "their own reflection"
       ],
-      "secret": "saw the Ancient One imitate a colleague",
+      "secret": "remembers a world where none of this happened",
       "traits": [
-        "brave",
-        "lucky"
+        "quiet",
+        "resilient"
       ],
-      "spawnHint": "Memory Vault"
+      "spawnHint": "Containment Mezzanine"
+    },
+    {
+      "id": "npc-2026-12-03-2",
+      "name": "Wren Ito",
+      "role": "medic",
+      "personality": "hysterical",
+      "fears": [
+        "the dark",
+        "mirrors"
+      ],
+      "secret": "knows a hidden route through the maintenance tunnels",
+      "traits": [
+        "quiet",
+        "brave"
+      ],
+      "spawnHint": "Quarantine Ring"
     }
   ],
   "locations": [
     {
-      "id": "loc-2026-12-02-0",
+      "id": "loc-2026-12-03-0",
       "name": "Flooded Sublevel",
       "atmosphere": "The temperature drops sharply. Your breath fogs. Something in the dark breathes with you.",
       "hazards": [
         "collapsing floor sections (slow movement required)",
-        "unstable lighting — the dark comes without warning"
-      ]
-    },
-    {
-      "id": "loc-2026-12-02-1",
-      "name": "Chapel of Static",
-      "atmosphere": "Bioluminescent mold traces the ceiling in patterns that almost form words.",
-      "hazards": [
-        "residual temporal discharge (sanity drains near the walls)",
         "biohazard mist (health drain without a filter)"
       ]
     },
     {
-      "id": "loc-2026-12-02-2",
-      "name": "Old Boiler Room",
-      "atmosphere": "Dust hangs motionless in the air, refusing to settle, as if time here has stopped.",
+      "id": "loc-2026-12-03-1",
+      "name": "Containment Mezzanine",
+      "atmosphere": "Every surface is covered in thin scratches — all at exactly eye height.",
       "hazards": [
-        "the Ancient One patrols this ring every few minutes",
+        "residual temporal discharge (sanity drains near the walls)",
+        "mimic zones: voices here are not who they claim to be"
+      ]
+    },
+    {
+      "id": "loc-2026-12-03-2",
+      "name": "Chapel of Static",
+      "atmosphere": "Emergency lights pulse like a slow heartbeat; the walls sweat condensation that never dries.",
+      "hazards": [
+        "residual temporal discharge (sanity drains near the walls)",
         "unstable lighting — the dark comes without warning"
       ]
     }
   ],
   "dialogue": [
-    "\"You shouldn't have come back here. It remembers you now.\"",
-    "\"Day 52. The lights went out at 3:04 and never came back properly.\"",
     "\"If you hear your own voice calling from the vents, do not answer it.\"",
-    "\"The Heart isn't the source. It's the wound. Something else did the cutting.\""
+    "\"I counted the screams last night. There were more than there are of us.\"",
+    "\"You shouldn't have come back here. It remembers you now.\"",
+    "\"It wears faces. If you see someone you lost — run.\""
   ],
-  "alienBehavior": "K'Thaal update: hunts by sound tonight — sprinting is suicide.",
+  "alienBehavior": "K'Thaal update: moves slower in the cold zones but sees farther.",
   "storyBranch": "A survivor offers you a working radio — if you'll retrieve a locket from the Flooded Sublevel."
 }
