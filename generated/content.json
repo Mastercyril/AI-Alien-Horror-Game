@@ -1,95 +1,95 @@
 {
   "build": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "generator": "scripts/daily-generate.mjs",
     "version": 2,
     "source": "deterministic daily generation (no external APIs)"
   },
   "npcs": [
     {
-      "id": "npc-2026-12-03-0",
-      "name": "Tobias Voss",
-      "role": "medic",
-      "personality": "devout",
+      "id": "npc-2026-12-04-0",
+      "name": "Kade Ito",
+      "role": "scientist",
+      "personality": "hysterical",
       "fears": [
         "enclosed spaces",
         "water"
       ],
-      "secret": "knows a hidden route through the maintenance tunnels",
+      "secret": "was paid to keep the containment logs quiet",
       "traits": [
-        "observant",
-        "quiet"
+        "resilient",
+        "lucky"
       ],
-      "spawnHint": "The Whispering Stairwell"
+      "spawnHint": "Flooded Sublevel"
     },
     {
-      "id": "npc-2026-12-03-1",
-      "name": "Silas Cruz",
-      "role": "cultist",
-      "personality": "devout",
+      "id": "npc-2026-12-04-1",
+      "name": "Wren Reyes",
+      "role": "engineer",
+      "personality": "obsessive",
       "fears": [
-        "enclosed spaces",
+        "the dark",
         "their own reflection"
       ],
-      "secret": "remembers a world where none of this happened",
+      "secret": "saw the Ancient One imitate a colleague",
       "traits": [
-        "quiet",
-        "resilient"
+        "brave",
+        "lucky"
       ],
       "spawnHint": "Containment Mezzanine"
     },
     {
-      "id": "npc-2026-12-03-2",
-      "name": "Wren Ito",
-      "role": "medic",
+      "id": "npc-2026-12-04-2",
+      "name": "Nadia Mercer",
+      "role": "engineer",
       "personality": "hysterical",
       "fears": [
-        "the dark",
-        "mirrors"
+        "water",
+        "the sound of breathing"
       ],
-      "secret": "knows a hidden route through the maintenance tunnels",
+      "secret": "has the key to the east wing barricade",
       "traits": [
-        "quiet",
-        "brave"
+        "resilient",
+        "lucky"
       ],
-      "spawnHint": "Quarantine Ring"
+      "spawnHint": "Containment Mezzanine"
     }
   ],
   "locations": [
     {
-      "id": "loc-2026-12-03-0",
-      "name": "Flooded Sublevel",
-      "atmosphere": "The temperature drops sharply. Your breath fogs. Something in the dark breathes with you.",
-      "hazards": [
-        "collapsing floor sections (slow movement required)",
-        "biohazard mist (health drain without a filter)"
-      ]
-    },
-    {
-      "id": "loc-2026-12-03-1",
-      "name": "Containment Mezzanine",
-      "atmosphere": "Every surface is covered in thin scratches — all at exactly eye height.",
+      "id": "loc-2026-12-04-0",
+      "name": "Garden of False Dawn",
+      "atmosphere": "A low drone vibrates through the floor. The air tastes of copper and old rain.",
       "hazards": [
         "residual temporal discharge (sanity drains near the walls)",
         "mimic zones: voices here are not who they claim to be"
       ]
     },
     {
-      "id": "loc-2026-12-03-2",
-      "name": "Chapel of Static",
-      "atmosphere": "Emergency lights pulse like a slow heartbeat; the walls sweat condensation that never dries.",
+      "id": "loc-2026-12-04-1",
+      "name": "The Sculpture Garden",
+      "atmosphere": "Dust hangs motionless in the air, refusing to settle, as if time here has stopped.",
       "hazards": [
         "residual temporal discharge (sanity drains near the walls)",
-        "unstable lighting — the dark comes without warning"
+        "mimic zones: voices here are not who they claim to be"
+      ]
+    },
+    {
+      "id": "loc-2026-12-04-2",
+      "name": "Old Boiler Room",
+      "atmosphere": "A low drone vibrates through the floor. The air tastes of copper and old rain.",
+      "hazards": [
+        "unstable lighting — the dark comes without warning",
+        "biohazard mist (health drain without a filter)"
       ]
     }
   ],
   "dialogue": [
-    "\"If you hear your own voice calling from the vents, do not answer it.\"",
+    "\"The doors only lock from the inside. Think about what that means.\"",
+    "\"The Heart isn't the source. It's the wound. Something else did the cutting.\"",
     "\"I counted the screams last night. There were more than there are of us.\"",
-    "\"You shouldn't have come back here. It remembers you now.\"",
-    "\"It wears faces. If you see someone you lost — run.\""
+    "\"You shouldn't have come back here. It remembers you now.\""
   ],
-  "alienBehavior": "K'Thaal update: moves slower in the cold zones but sees farther.",
-  "storyBranch": "A survivor offers you a working radio — if you'll retrieve a locket from the Flooded Sublevel."
+  "alienBehavior": "K'Thaal update: is mimicking Sarah's voice near the chapel.",
+  "storyBranch": "All the clocks reset to 3:04 AM. Something wants that moment to happen again."
 }
