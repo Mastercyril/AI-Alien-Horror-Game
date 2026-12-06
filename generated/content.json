@@ -1,95 +1,95 @@
 {
   "build": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "generator": "scripts/daily-generate.mjs",
     "version": 2,
     "source": "deterministic daily generation (no external APIs)"
   },
   "npcs": [
     {
-      "id": "npc-2026-12-05-0",
-      "name": "Kade Okafor",
+      "id": "npc-2026-12-06-0",
+      "name": "June Mercer",
+      "role": "scientist",
+      "personality": "coldly rational",
+      "fears": [
+        "the sound of breathing",
+        "the dark"
+      ],
+      "secret": "was paid to keep the containment logs quiet",
+      "traits": [
+        "fast",
+        "quiet"
+      ],
+      "spawnHint": "The Whispering Stairwell"
+    },
+    {
+      "id": "npc-2026-12-06-1",
+      "name": "Wren Vance",
       "role": "survivor",
       "personality": "obsessive",
       "fears": [
-        "the sound of breathing",
-        "mirrors"
-      ],
-      "secret": "knows a hidden route through the maintenance tunnels",
-      "traits": [
-        "fast",
-        "resilient"
-      ],
-      "spawnHint": "Observation Ward B"
-    },
-    {
-      "id": "npc-2026-12-05-1",
-      "name": "Yuki Ito",
-      "role": "medic",
-      "personality": "hysterical",
-      "fears": [
-        "the sound of breathing",
-        "mirrors"
+        "the dark",
+        "being forgotten"
       ],
       "secret": "has the key to the east wing barricade",
       "traits": [
         "observant",
         "lucky"
       ],
-      "spawnHint": "Quarantine Ring"
+      "spawnHint": "Memory Vault"
     },
     {
-      "id": "npc-2026-12-05-2",
-      "name": "Elias Cruz",
-      "role": "survivor",
-      "personality": "paranoid but kind",
+      "id": "npc-2026-12-06-2",
+      "name": "Ivy Reyes",
+      "role": "scientist",
+      "personality": "unnervingly calm",
       "fears": [
-        "the whispers in the vents",
-        "being forgotten"
+        "the sound of breathing",
+        "mirrors"
       ],
-      "secret": "saw the Ancient One imitate a colleague",
+      "secret": "was paid to keep the containment logs quiet",
       "traits": [
-        "brave",
-        "resilient"
+        "quiet",
+        "fast"
       ],
-      "spawnHint": "Old Boiler Room"
+      "spawnHint": "Memory Vault"
     }
   ],
   "locations": [
     {
-      "id": "loc-2026-12-05-0",
-      "name": "Observation Ward B",
-      "atmosphere": "Bioluminescent mold traces the ceiling in patterns that almost form words.",
-      "hazards": [
-        "residual temporal discharge (sanity drains near the walls)",
-        "mimic zones: voices here are not who they claim to be"
-      ]
-    },
-    {
-      "id": "loc-2026-12-05-1",
-      "name": "The Whispering Stairwell",
-      "atmosphere": "Every surface is covered in thin scratches — all at exactly eye height.",
+      "id": "loc-2026-12-06-0",
+      "name": "Garden of False Dawn",
+      "atmosphere": "The temperature drops sharply. Your breath fogs. Something in the dark breathes with you.",
       "hazards": [
         "mimic zones: voices here are not who they claim to be",
-        "biohazard mist (health drain without a filter)"
+        "residual temporal discharge (sanity drains near the walls)"
       ]
     },
     {
-      "id": "loc-2026-12-05-2",
-      "name": "Old Boiler Room",
-      "atmosphere": "Dust hangs motionless in the air, refusing to settle, as if time here has stopped.",
+      "id": "loc-2026-12-06-1",
+      "name": "Memory Vault",
+      "atmosphere": "Every surface is covered in thin scratches — all at exactly eye height.",
       "hazards": [
-        "the Ancient One patrols this ring every few minutes",
-        "collapsing floor sections (slow movement required)"
+        "residual temporal discharge (sanity drains near the walls)",
+        "the Ancient One patrols this ring every few minutes"
+      ]
+    },
+    {
+      "id": "loc-2026-12-06-2",
+      "name": "Containment Mezzanine",
+      "atmosphere": "Every surface is covered in thin scratches — all at exactly eye height.",
+      "hazards": [
+        "unstable lighting — the dark comes without warning",
+        "biohazard mist (health drain without a filter)"
       ]
     }
   ],
   "dialogue": [
-    "\"The Heart isn't the source. It's the wound. Something else did the cutting.\"",
-    "\"Don't trust the version of me that's kind. I've never been kind.\"",
+    "\"Day 52. The lights went out at 3:04 and never came back properly.\"",
     "\"I counted the screams last night. There were more than there are of us.\"",
-    "\"The doors only lock from the inside. Think about what that means.\""
+    "\"Don't trust the version of me that's kind. I've never been kind.\"",
+    "\"If you hear your own voice calling from the vents, do not answer it.\""
   ],
-  "alienBehavior": "K'Thaal update: is mimicking Sarah's voice near the chapel.",
-  "storyBranch": "The entity leaves a gift outside the safe room: a photograph of you, taken from behind, tonight."
+  "alienBehavior": "K'Thaal update: moves slower in the cold zones but sees farther.",
+  "storyBranch": "The quarantine door is open for the first time. Nobody who enters has aged since."
 }
