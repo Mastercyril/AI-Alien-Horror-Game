@@ -1,83 +1,83 @@
 {
   "build": {
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "generator": "scripts/daily-generate.mjs",
     "version": 2,
     "source": "deterministic daily generation (no external APIs)"
   },
   "npcs": [
     {
-      "id": "npc-2026-12-06-0",
-      "name": "June Mercer",
+      "id": "npc-2026-12-07-0",
+      "name": "Dahlia Ashford",
       "role": "scientist",
       "personality": "coldly rational",
       "fears": [
         "the sound of breathing",
-        "the dark"
+        "enclosed spaces"
       ],
-      "secret": "was paid to keep the containment logs quiet",
+      "secret": "is slowly turning into something else",
       "traits": [
-        "fast",
-        "quiet"
-      ],
-      "spawnHint": "The Whispering Stairwell"
-    },
-    {
-      "id": "npc-2026-12-06-1",
-      "name": "Wren Vance",
-      "role": "survivor",
-      "personality": "obsessive",
-      "fears": [
-        "the dark",
-        "being forgotten"
-      ],
-      "secret": "has the key to the east wing barricade",
-      "traits": [
-        "observant",
-        "lucky"
-      ],
-      "spawnHint": "Memory Vault"
-    },
-    {
-      "id": "npc-2026-12-06-2",
-      "name": "Ivy Reyes",
-      "role": "scientist",
-      "personality": "unnervingly calm",
-      "fears": [
-        "the sound of breathing",
-        "mirrors"
-      ],
-      "secret": "was paid to keep the containment logs quiet",
-      "traits": [
-        "quiet",
+        "lucky",
         "fast"
       ],
-      "spawnHint": "Memory Vault"
+      "spawnHint": "Flooded Sublevel"
+    },
+    {
+      "id": "npc-2026-12-07-1",
+      "name": "Sarah Voss",
+      "role": "cultist",
+      "personality": "hysterical",
+      "fears": [
+        "the sound of breathing",
+        "water"
+      ],
+      "secret": "is slowly turning into something else",
+      "traits": [
+        "fast",
+        "brave"
+      ],
+      "spawnHint": "Quarantine Ring"
+    },
+    {
+      "id": "npc-2026-12-07-2",
+      "name": "Elias Okafor",
+      "role": "guard",
+      "personality": "paranoid but kind",
+      "fears": [
+        "being forgotten",
+        "enclosed spaces"
+      ],
+      "secret": "remembers a world where none of this happened",
+      "traits": [
+        "observant",
+        "brave"
+      ],
+      "spawnHint": "Observation Ward B"
     }
   ],
   "locations": [
     {
-      "id": "loc-2026-12-06-0",
-      "name": "Garden of False Dawn",
-      "atmosphere": "The temperature drops sharply. Your breath fogs. Something in the dark breathes with you.",
+      "id": "loc-2026-12-07-0",
+      "name": "The Whispering Stairwell",
+      "atmosphere": "Bioluminescent mold traces the ceiling in patterns that almost form words.",
       "hazards": [
         "mimic zones: voices here are not who they claim to be",
-        "residual temporal discharge (sanity drains near the walls)"
+        "unstable lighting — the dark comes without warning"
       ]
     },
     {
-      "id": "loc-2026-12-06-1",
-      "name": "Memory Vault",
-      "atmosphere": "Every surface is covered in thin scratches — all at exactly eye height.",
+      "id": "loc-2026-12-07-1",
+      "name": "Chapel of Static",
+      "atmosphere": "A low drone vibrates through the floor. The air tastes of copper and old rain.",
       "hazards": [
-        "residual temporal discharge (sanity drains near the walls)",
-        "the Ancient One patrols this ring every few minutes"
+        "the Ancient One patrols this ring every few minutes",
+        "mimic zones: voices here are not who they claim to be"
       ]
     },
     {
-      "id": "loc-2026-12-06-2",
-      "name": "Containment Mezzanine",
-      "atmosphere": "Every surface is covered in thin scratches — all at exactly eye height.",
+      "id": "loc-2026-12-07-2",
+      "name": "The Sculpture Garden",
+      "atmosphere": "A low drone vibrates through the floor. The air tastes of copper and old rain.",
       "hazards": [
         "unstable lighting — the dark comes without warning",
         "biohazard mist (health drain without a filter)"
@@ -85,11 +85,11 @@
     }
   ],
   "dialogue": [
-    "\"Day 52. The lights went out at 3:04 and never came back properly.\"",
-    "\"I counted the screams last night. There were more than there are of us.\"",
-    "\"Don't trust the version of me that's kind. I've never been kind.\"",
-    "\"If you hear your own voice calling from the vents, do not answer it.\""
+    "\"The doors only lock from the inside. Think about what that means.\"",
+    "\"The Heart isn't the source. It's the wound. Something else did the cutting.\"",
+    "\"It wears faces. If you see someone you lost — run.\"",
+    "\"Day 52. The lights went out at 3:04 and never came back properly.\""
   ],
   "alienBehavior": "K'Thaal update: moves slower in the cold zones but sees farther.",
-  "storyBranch": "The quarantine door is open for the first time. Nobody who enters has aged since."
+  "storyBranch": "A survivor offers you a working radio — if you'll retrieve a locket from the Flooded Sublevel."
 }
