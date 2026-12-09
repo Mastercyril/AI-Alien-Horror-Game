@@ -1,95 +1,95 @@
 {
   "build": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "generator": "scripts/daily-generate.mjs",
     "version": 2,
     "source": "deterministic daily generation (no external APIs)"
   },
   "npcs": [
     {
-      "id": "npc-2026-12-08-0",
-      "name": "Ivy Mercer",
-      "role": "medic",
-      "personality": "obsessive",
-      "fears": [
-        "water",
-        "the dark"
-      ],
-      "secret": "made a deal with the entity in the Heart",
-      "traits": [
-        "resilient",
-        "brave"
-      ],
-      "spawnHint": "The Sculpture Garden"
-    },
-    {
-      "id": "npc-2026-12-08-1",
-      "name": "Elias Ashford",
-      "role": "child",
+      "id": "npc-2026-12-09-0",
+      "name": "Marcus Vance",
+      "role": "survivor",
       "personality": "hysterical",
       "fears": [
-        "their own reflection",
-        "the sound of breathing"
+        "the dark",
+        "their own reflection"
+      ],
+      "secret": "saw the Ancient One imitate a colleague",
+      "traits": [
+        "lucky",
+        "brave"
+      ],
+      "spawnHint": "Garden of False Dawn"
+    },
+    {
+      "id": "npc-2026-12-09-1",
+      "name": "Ivy Nakamura",
+      "role": "scientist",
+      "personality": "paranoid but kind",
+      "fears": [
+        "the whispers in the vents",
+        "the dark"
+      ],
+      "secret": "knows a hidden route through the maintenance tunnels",
+      "traits": [
+        "resilient",
+        "lucky"
+      ],
+      "spawnHint": "Flooded Sublevel"
+    },
+    {
+      "id": "npc-2026-12-09-2",
+      "name": "Sarah Lindqvist",
+      "role": "child",
+      "personality": "unnervingly calm",
+      "fears": [
+        "the sound of breathing",
+        "being forgotten"
       ],
       "secret": "remembers a world where none of this happened",
       "traits": [
-        "resilient",
-        "observant"
-      ],
-      "spawnHint": "Quarantine Ring"
-    },
-    {
-      "id": "npc-2026-12-08-2",
-      "name": "Silas Cruz",
-      "role": "survivor",
-      "personality": "devout",
-      "fears": [
-        "the dark",
-        "being forgotten"
-      ],
-      "secret": "made a deal with the entity in the Heart",
-      "traits": [
         "lucky",
-        "quiet"
+        "resilient"
       ],
-      "spawnHint": "Garden of False Dawn"
+      "spawnHint": "Flooded Sublevel"
     }
   ],
   "locations": [
     {
-      "id": "loc-2026-12-08-0",
-      "name": "Containment Mezzanine",
+      "id": "loc-2026-12-09-0",
+      "name": "The Whispering Stairwell",
       "atmosphere": "Bioluminescent mold traces the ceiling in patterns that almost form words.",
       "hazards": [
-        "unstable lighting — the dark comes without warning",
+        "biohazard mist (health drain without a filter)",
         "mimic zones: voices here are not who they claim to be"
       ]
     },
     {
-      "id": "loc-2026-12-08-1",
-      "name": "Flooded Sublevel",
-      "atmosphere": "Bioluminescent mold traces the ceiling in patterns that almost form words.",
+      "id": "loc-2026-12-09-1",
+      "name": "Chapel of Static",
+      "atmosphere": "Emergency lights pulse like a slow heartbeat; the walls sweat condensation that never dries.",
       "hazards": [
         "residual temporal discharge (sanity drains near the walls)",
-        "biohazard mist (health drain without a filter)"
+        "collapsing floor sections (slow movement required)"
       ]
     },
     {
-      "id": "loc-2026-12-08-2",
-      "name": "Quarantine Ring",
-      "atmosphere": "A low drone vibrates through the floor. The air tastes of copper and old rain.",
+      "id": "loc-2026-12-09-2",
+      "name": "Flooded Sublevel",
+      "atmosphere": "Emergency lights pulse like a slow heartbeat; the walls sweat condensation that never dries.",
       "hazards": [
-        "biohazard mist (health drain without a filter)",
-        "unstable lighting — the dark comes without warning"
+        "unstable lighting — the dark comes without warning",
+        "residual temporal discharge (sanity drains near the walls)"
       ]
     }
   ],
   "dialogue": [
-    "\"Don't trust the version of me that's kind. I've never been kind.\"",
-    "\"Day 52. The lights went out at 3:04 and never came back properly.\"",
-    "\"The Heart isn't the source. It's the wound. Something else did the cutting.\"",
-    "\"If you hear your own voice calling from the vents, do not answer it.\""
+    "\"You shouldn't have come back here. It remembers you now.\"",
+    "\"If you hear your own voice calling from the vents, do not answer it.\"",
+    "\"The doors only lock from the inside. Think about what that means.\"",
+    "\"The Heart isn't the source. It's the wound. Something else did the cutting.\""
   ],
-  "alienBehavior": "K'Thaal update: moves slower in the cold zones but sees farther.",
+  "alienBehavior": "K'Thaal update: patrols in counter-clockwise loops, faster after each kill.",
   "storyBranch": "The entity leaves a gift outside the safe room: a photograph of you, taken from behind, tonight."
 }
