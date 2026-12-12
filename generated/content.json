@@ -1,95 +1,95 @@
 {
   "build": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "generator": "scripts/daily-generate.mjs",
     "version": 2,
     "source": "deterministic daily generation (no external APIs)"
   },
   "npcs": [
     {
-      "id": "npc-2026-12-11-0",
-      "name": "Sarah Lindqvist",
+      "id": "npc-2026-12-12-0",
+      "name": "Silas Nakamura",
       "role": "medic",
-      "personality": "fatalistic",
-      "fears": [
-        "their own reflection",
-        "the sound of breathing"
-      ],
-      "secret": "is slowly turning into something else",
-      "traits": [
-        "lucky",
-        "observant"
-      ],
-      "spawnHint": "The Sculpture Garden"
-    },
-    {
-      "id": "npc-2026-12-11-1",
-      "name": "Roman Petrov",
-      "role": "medic",
-      "personality": "hysterical",
+      "personality": "paranoid but kind",
       "fears": [
         "mirrors",
-        "enclosed spaces"
+        "being forgotten"
       ],
-      "secret": "made a deal with the entity in the Heart",
+      "secret": "saw the Ancient One imitate a colleague",
       "traits": [
         "fast",
-        "lucky"
+        "resilient"
       ],
-      "spawnHint": "Memory Vault"
+      "spawnHint": "Old Boiler Room"
     },
     {
-      "id": "npc-2026-12-11-2",
-      "name": "Silas Okafor",
-      "role": "engineer",
-      "personality": "sarcastic under pressure",
+      "id": "npc-2026-12-12-1",
+      "name": "Sarah Mercer",
+      "role": "child",
+      "personality": "fatalistic",
       "fears": [
-        "the sound of breathing",
-        "enclosed spaces"
+        "enclosed spaces",
+        "mirrors"
       ],
-      "secret": "made a deal with the entity in the Heart",
+      "secret": "has the key to the east wing barricade",
       "traits": [
         "quiet",
         "observant"
       ],
-      "spawnHint": "Containment Mezzanine"
+      "spawnHint": "The Whispering Stairwell"
+    },
+    {
+      "id": "npc-2026-12-12-2",
+      "name": "June Okafor",
+      "role": "survivor",
+      "personality": "devout",
+      "fears": [
+        "mirrors",
+        "the dark"
+      ],
+      "secret": "has the key to the east wing barricade",
+      "traits": [
+        "brave",
+        "lucky"
+      ],
+      "spawnHint": "The Sculpture Garden"
     }
   ],
   "locations": [
     {
-      "id": "loc-2026-12-11-0",
-      "name": "The Sculpture Garden",
-      "atmosphere": "Emergency lights pulse like a slow heartbeat; the walls sweat condensation that never dries.",
-      "hazards": [
-        "mimic zones: voices here are not who they claim to be",
-        "collapsing floor sections (slow movement required)"
-      ]
-    },
-    {
-      "id": "loc-2026-12-11-1",
-      "name": "Memory Vault",
-      "atmosphere": "A low drone vibrates through the floor. The air tastes of copper and old rain.",
+      "id": "loc-2026-12-12-0",
+      "name": "Flooded Sublevel",
+      "atmosphere": "Every surface is covered in thin scratches — all at exactly eye height.",
       "hazards": [
         "mimic zones: voices here are not who they claim to be",
         "biohazard mist (health drain without a filter)"
       ]
     },
     {
-      "id": "loc-2026-12-11-2",
-      "name": "The Whispering Stairwell",
-      "atmosphere": "A low drone vibrates through the floor. The air tastes of copper and old rain.",
+      "id": "loc-2026-12-12-1",
+      "name": "The Sculpture Garden",
+      "atmosphere": "Emergency lights pulse like a slow heartbeat; the walls sweat condensation that never dries.",
       "hazards": [
-        "unstable lighting — the dark comes without warning",
+        "collapsing floor sections (slow movement required)",
+        "the Ancient One patrols this ring every few minutes"
+      ]
+    },
+    {
+      "id": "loc-2026-12-12-2",
+      "name": "Containment Mezzanine",
+      "atmosphere": "Dust hangs motionless in the air, refusing to settle, as if time here has stopped.",
+      "hazards": [
+        "the Ancient One patrols this ring every few minutes",
         "collapsing floor sections (slow movement required)"
       ]
     }
   ],
   "dialogue": [
+    "\"I counted the screams last night. There were more than there are of us.\"",
+    "\"If you hear your own voice calling from the vents, do not answer it.\"",
     "\"Day 52. The lights went out at 3:04 and never came back properly.\"",
-    "\"It wears faces. If you see someone you lost — run.\"",
-    "\"You shouldn't have come back here. It remembers you now.\"",
-    "\"The Heart isn't the source. It's the wound. Something else did the cutting.\""
+    "\"You shouldn't have come back here. It remembers you now.\""
   ],
-  "alienBehavior": "K'Thaal update: hunts by sound tonight — sprinting is suicide.",
-  "storyBranch": "The quarantine door is open for the first time. Nobody who enters has aged since."
+  "alienBehavior": "K'Thaal update: patrols in counter-clockwise loops, faster after each kill.",
+  "storyBranch": "All the clocks reset to 3:04 AM. Something wants that moment to happen again."
 }
