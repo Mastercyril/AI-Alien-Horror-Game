@@ -1,95 +1,95 @@
 {
   "build": {
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "generator": "scripts/daily-generate.mjs",
     "version": 2,
     "source": "deterministic daily generation (no external APIs)"
   },
   "npcs": [
     {
-      "id": "npc-2026-12-12-0",
-      "name": "Silas Nakamura",
-      "role": "medic",
-      "personality": "paranoid but kind",
+      "id": "npc-2026-12-13-0",
+      "name": "Marcus Okafor",
+      "role": "scientist",
+      "personality": "coldly rational",
       "fears": [
         "mirrors",
-        "being forgotten"
+        "their own reflection"
       ],
-      "secret": "saw the Ancient One imitate a colleague",
+      "secret": "knows a hidden route through the maintenance tunnels",
+      "traits": [
+        "lucky",
+        "fast"
+      ],
+      "spawnHint": "Garden of False Dawn"
+    },
+    {
+      "id": "npc-2026-12-13-1",
+      "name": "Elias Ashford",
+      "role": "scientist",
+      "personality": "obsessive",
+      "fears": [
+        "the whispers in the vents",
+        "the dark"
+      ],
+      "secret": "was paid to keep the containment logs quiet",
       "traits": [
         "fast",
-        "resilient"
+        "lucky"
       ],
-      "spawnHint": "Old Boiler Room"
+      "spawnHint": "Containment Mezzanine"
     },
     {
-      "id": "npc-2026-12-12-1",
-      "name": "Sarah Mercer",
-      "role": "child",
-      "personality": "fatalistic",
+      "id": "npc-2026-12-13-2",
+      "name": "Ivy Reyes",
+      "role": "scientist",
+      "personality": "paranoid but kind",
       "fears": [
         "enclosed spaces",
-        "mirrors"
-      ],
-      "secret": "has the key to the east wing barricade",
-      "traits": [
-        "quiet",
-        "observant"
-      ],
-      "spawnHint": "The Whispering Stairwell"
-    },
-    {
-      "id": "npc-2026-12-12-2",
-      "name": "June Okafor",
-      "role": "survivor",
-      "personality": "devout",
-      "fears": [
-        "mirrors",
         "the dark"
       ],
       "secret": "has the key to the east wing barricade",
       "traits": [
-        "brave",
-        "lucky"
+        "quiet",
+        "brave"
       ],
-      "spawnHint": "The Sculpture Garden"
+      "spawnHint": "The Whispering Stairwell"
     }
   ],
   "locations": [
     {
-      "id": "loc-2026-12-12-0",
-      "name": "Flooded Sublevel",
-      "atmosphere": "Every surface is covered in thin scratches — all at exactly eye height.",
-      "hazards": [
-        "mimic zones: voices here are not who they claim to be",
-        "biohazard mist (health drain without a filter)"
-      ]
-    },
-    {
-      "id": "loc-2026-12-12-1",
-      "name": "The Sculpture Garden",
+      "id": "loc-2026-12-13-0",
+      "name": "The Whispering Stairwell",
       "atmosphere": "Emergency lights pulse like a slow heartbeat; the walls sweat condensation that never dries.",
       "hazards": [
-        "collapsing floor sections (slow movement required)",
-        "the Ancient One patrols this ring every few minutes"
+        "biohazard mist (health drain without a filter)",
+        "mimic zones: voices here are not who they claim to be"
       ]
     },
     {
-      "id": "loc-2026-12-12-2",
+      "id": "loc-2026-12-13-1",
+      "name": "Flooded Sublevel",
+      "atmosphere": "Dust hangs motionless in the air, refusing to settle, as if time here has stopped.",
+      "hazards": [
+        "the Ancient One patrols this ring every few minutes",
+        "mimic zones: voices here are not who they claim to be"
+      ]
+    },
+    {
+      "id": "loc-2026-12-13-2",
       "name": "Containment Mezzanine",
       "atmosphere": "Dust hangs motionless in the air, refusing to settle, as if time here has stopped.",
       "hazards": [
         "the Ancient One patrols this ring every few minutes",
-        "collapsing floor sections (slow movement required)"
+        "unstable lighting — the dark comes without warning"
       ]
     }
   ],
   "dialogue": [
-    "\"I counted the screams last night. There were more than there are of us.\"",
-    "\"If you hear your own voice calling from the vents, do not answer it.\"",
+    "\"You shouldn't have come back here. It remembers you now.\"",
+    "\"It wears faces. If you see someone you lost — run.\"",
     "\"Day 52. The lights went out at 3:04 and never came back properly.\"",
-    "\"You shouldn't have come back here. It remembers you now.\""
+    "\"Don't trust the version of me that's kind. I've never been kind.\""
   ],
   "alienBehavior": "K'Thaal update: patrols in counter-clockwise loops, faster after each kill.",
-  "storyBranch": "All the clocks reset to 3:04 AM. Something wants that moment to happen again."
+  "storyBranch": "A survivor offers you a working radio — if you'll retrieve a locket from the Flooded Sublevel."
 }
