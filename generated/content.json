@@ -1,95 +1,95 @@
 {
   "build": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "generator": "scripts/daily-generate.mjs",
     "version": 2,
     "source": "deterministic daily generation (no external APIs)"
   },
   "npcs": [
     {
-      "id": "npc-2026-12-14-0",
-      "name": "Mira Ito",
-      "role": "survivor",
-      "personality": "coldly rational",
+      "id": "npc-2026-12-15-0",
+      "name": "Yuki Cruz",
+      "role": "engineer",
+      "personality": "sarcastic under pressure",
       "fears": [
-        "their own reflection",
+        "mirrors",
         "the whispers in the vents"
       ],
       "secret": "is slowly turning into something else",
       "traits": [
-        "quiet",
-        "brave"
+        "resilient",
+        "quiet"
       ],
-      "spawnHint": "Flooded Sublevel"
+      "spawnHint": "Quarantine Ring"
     },
     {
-      "id": "npc-2026-12-14-1",
-      "name": "Silas Voss",
-      "role": "child",
-      "personality": "obsessive",
+      "id": "npc-2026-12-15-1",
+      "name": "Silas Hale",
+      "role": "scientist",
+      "personality": "unnervingly calm",
       "fears": [
-        "the dark",
+        "the sound of breathing",
         "enclosed spaces"
-      ],
-      "secret": "was paid to keep the containment logs quiet",
-      "traits": [
-        "lucky",
-        "resilient"
-      ],
-      "spawnHint": "The Whispering Stairwell"
-    },
-    {
-      "id": "npc-2026-12-14-2",
-      "name": "Kade Lindqvist",
-      "role": "informant",
-      "personality": "hysterical",
-      "fears": [
-        "their own reflection",
-        "the dark"
       ],
       "secret": "remembers a world where none of this happened",
       "traits": [
         "quiet",
-        "fast"
+        "brave"
+      ],
+      "spawnHint": "Observation Ward B"
+    },
+    {
+      "id": "npc-2026-12-15-2",
+      "name": "Elias Hale",
+      "role": "guard",
+      "personality": "coldly rational",
+      "fears": [
+        "their own reflection",
+        "being forgotten"
+      ],
+      "secret": "made a deal with the entity in the Heart",
+      "traits": [
+        "fast",
+        "lucky"
       ],
       "spawnHint": "The Whispering Stairwell"
     }
   ],
   "locations": [
     {
-      "id": "loc-2026-12-14-0",
-      "name": "Observation Ward B",
-      "atmosphere": "The temperature drops sharply. Your breath fogs. Something in the dark breathes with you.",
-      "hazards": [
-        "the Ancient One patrols this ring every few minutes",
-        "residual temporal discharge (sanity drains near the walls)"
-      ]
-    },
-    {
-      "id": "loc-2026-12-14-1",
-      "name": "Chapel of Static",
+      "id": "loc-2026-12-15-0",
+      "name": "Garden of False Dawn",
       "atmosphere": "Emergency lights pulse like a slow heartbeat; the walls sweat condensation that never dries.",
       "hazards": [
-        "biohazard mist (health drain without a filter)",
-        "collapsing floor sections (slow movement required)"
+        "residual temporal discharge (sanity drains near the walls)",
+        "biohazard mist (health drain without a filter)"
       ]
     },
     {
-      "id": "loc-2026-12-14-2",
-      "name": "Flooded Sublevel",
+      "id": "loc-2026-12-15-1",
+      "name": "Containment Mezzanine",
       "atmosphere": "Dust hangs motionless in the air, refusing to settle, as if time here has stopped.",
       "hazards": [
-        "collapsing floor sections (slow movement required)",
-        "mimic zones: voices here are not who they claim to be"
+        "residual temporal discharge (sanity drains near the walls)",
+        "biohazard mist (health drain without a filter)"
+      ]
+    },
+    {
+      "id": "loc-2026-12-15-2",
+      "name": "The Sculpture Garden",
+      "atmosphere": "Dust hangs motionless in the air, refusing to settle, as if time here has stopped.",
+      "hazards": [
+        "residual temporal discharge (sanity drains near the walls)",
+        "biohazard mist (health drain without a filter)"
       ]
     }
   ],
   "dialogue": [
-    "\"Day 52. The lights went out at 3:04 and never came back properly.\"",
     "\"Don't trust the version of me that's kind. I've never been kind.\"",
-    "\"If you hear your own voice calling from the vents, do not answer it.\"",
-    "\"You shouldn't have come back here. It remembers you now.\""
+    "\"The doors only lock from the inside. Think about what that means.\"",
+    "\"I counted the screams last night. There were more than there are of us.\"",
+    "\"The Heart isn't the source. It's the wound. Something else did the cutting.\""
   ],
-  "alienBehavior": "K'Thaal update: is mimicking Sarah's voice near the chapel.",
-  "storyBranch": "A survivor offers you a working radio — if you'll retrieve a locket from the Flooded Sublevel."
+  "alienBehavior": "K'Thaal update: has learned the locker routes; hiding spots shift value.",
+  "storyBranch": "The quarantine door is open for the first time. Nobody who enters has aged since."
 }
