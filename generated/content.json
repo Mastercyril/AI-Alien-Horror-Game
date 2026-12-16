@@ -1,95 +1,95 @@
 {
   "build": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "generator": "scripts/daily-generate.mjs",
     "version": 2,
     "source": "deterministic daily generation (no external APIs)"
   },
   "npcs": [
     {
-      "id": "npc-2026-12-15-0",
-      "name": "Yuki Cruz",
-      "role": "engineer",
-      "personality": "sarcastic under pressure",
-      "fears": [
-        "mirrors",
-        "the whispers in the vents"
-      ],
-      "secret": "is slowly turning into something else",
-      "traits": [
-        "resilient",
-        "quiet"
-      ],
-      "spawnHint": "Quarantine Ring"
-    },
-    {
-      "id": "npc-2026-12-15-1",
-      "name": "Silas Hale",
-      "role": "scientist",
+      "id": "npc-2026-12-16-0",
+      "name": "Sarah Ito",
+      "role": "cultist",
       "personality": "unnervingly calm",
       "fears": [
-        "the sound of breathing",
-        "enclosed spaces"
-      ],
-      "secret": "remembers a world where none of this happened",
-      "traits": [
-        "quiet",
-        "brave"
-      ],
-      "spawnHint": "Observation Ward B"
-    },
-    {
-      "id": "npc-2026-12-15-2",
-      "name": "Elias Hale",
-      "role": "guard",
-      "personality": "coldly rational",
-      "fears": [
-        "their own reflection",
+        "enclosed spaces",
         "being forgotten"
       ],
-      "secret": "made a deal with the entity in the Heart",
+      "secret": "saw the Ancient One imitate a colleague",
       "traits": [
         "fast",
-        "lucky"
+        "observant"
       ],
-      "spawnHint": "The Whispering Stairwell"
+      "spawnHint": "Chapel of Static"
+    },
+    {
+      "id": "npc-2026-12-16-1",
+      "name": "Kade Hale",
+      "role": "engineer",
+      "personality": "coldly rational",
+      "fears": [
+        "the dark",
+        "being forgotten"
+      ],
+      "secret": "saw the Ancient One imitate a colleague",
+      "traits": [
+        "brave",
+        "fast"
+      ],
+      "spawnHint": "Chapel of Static"
+    },
+    {
+      "id": "npc-2026-12-16-2",
+      "name": "Mira Vance",
+      "role": "informant",
+      "personality": "obsessive",
+      "fears": [
+        "being forgotten",
+        "water"
+      ],
+      "secret": "saw the Ancient One imitate a colleague",
+      "traits": [
+        "observant",
+        "quiet"
+      ],
+      "spawnHint": "The Sculpture Garden"
     }
   ],
   "locations": [
     {
-      "id": "loc-2026-12-15-0",
-      "name": "Garden of False Dawn",
+      "id": "loc-2026-12-16-0",
+      "name": "Memory Vault",
       "atmosphere": "Emergency lights pulse like a slow heartbeat; the walls sweat condensation that never dries.",
       "hazards": [
-        "residual temporal discharge (sanity drains near the walls)",
+        "the Ancient One patrols this ring every few minutes",
         "biohazard mist (health drain without a filter)"
       ]
     },
     {
-      "id": "loc-2026-12-15-1",
-      "name": "Containment Mezzanine",
-      "atmosphere": "Dust hangs motionless in the air, refusing to settle, as if time here has stopped.",
+      "id": "loc-2026-12-16-1",
+      "name": "Flooded Sublevel",
+      "atmosphere": "Emergency lights pulse like a slow heartbeat; the walls sweat condensation that never dries.",
       "hazards": [
-        "residual temporal discharge (sanity drains near the walls)",
-        "biohazard mist (health drain without a filter)"
+        "biohazard mist (health drain without a filter)",
+        "the Ancient One patrols this ring every few minutes"
       ]
     },
     {
-      "id": "loc-2026-12-15-2",
-      "name": "The Sculpture Garden",
+      "id": "loc-2026-12-16-2",
+      "name": "The Whispering Stairwell",
       "atmosphere": "Dust hangs motionless in the air, refusing to settle, as if time here has stopped.",
       "hazards": [
-        "residual temporal discharge (sanity drains near the walls)",
-        "biohazard mist (health drain without a filter)"
+        "mimic zones: voices here are not who they claim to be",
+        "the Ancient One patrols this ring every few minutes"
       ]
     }
   ],
   "dialogue": [
     "\"Don't trust the version of me that's kind. I've never been kind.\"",
-    "\"The doors only lock from the inside. Think about what that means.\"",
     "\"I counted the screams last night. There were more than there are of us.\"",
-    "\"The Heart isn't the source. It's the wound. Something else did the cutting.\""
+    "\"Day 52. The lights went out at 3:04 and never came back properly.\"",
+    "\"If you hear your own voice calling from the vents, do not answer it.\""
   ],
-  "alienBehavior": "K'Thaal update: has learned the locker routes; hiding spots shift value.",
-  "storyBranch": "The quarantine door is open for the first time. Nobody who enters has aged since."
+  "alienBehavior": "K'Thaal update: moves slower in the cold zones but sees farther.",
+  "storyBranch": "A power fluctuation reveals a corridor that isn't on any map. It smells of your childhood home."
 }
