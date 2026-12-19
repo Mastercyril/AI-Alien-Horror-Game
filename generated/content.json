@@ -1,95 +1,95 @@
 {
   "build": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "generator": "scripts/daily-generate.mjs",
     "version": 2,
     "source": "deterministic daily generation (no external APIs)"
   },
   "npcs": [
     {
-      "id": "npc-2026-12-18-0",
-      "name": "Silas Nakamura",
+      "id": "npc-2026-12-19-0",
+      "name": "Dahlia Mercer",
       "role": "informant",
-      "personality": "unnervingly calm",
+      "personality": "devout",
       "fears": [
-        "the sound of breathing",
-        "water"
+        "mirrors",
+        "the dark"
       ],
-      "secret": "made a deal with the entity in the Heart",
+      "secret": "knows a hidden route through the maintenance tunnels",
       "traits": [
-        "fast",
-        "observant"
+        "resilient",
+        "lucky"
       ],
-      "spawnHint": "Containment Mezzanine"
+      "spawnHint": "The Sculpture Garden"
     },
     {
-      "id": "npc-2026-12-18-1",
-      "name": "Dahlia Reyes",
-      "role": "child",
-      "personality": "unnervingly calm",
+      "id": "npc-2026-12-19-1",
+      "name": "Nadia Lindqvist",
+      "role": "guard",
+      "personality": "devout",
       "fears": [
-        "enclosed spaces",
-        "mirrors"
+        "mirrors",
+        "the sound of breathing"
       ],
-      "secret": "is slowly turning into something else",
+      "secret": "has the key to the east wing barricade",
       "traits": [
-        "lucky",
+        "brave",
+        "lucky"
+      ],
+      "spawnHint": "Garden of False Dawn"
+    },
+    {
+      "id": "npc-2026-12-19-2",
+      "name": "Kade Cruz",
+      "role": "child",
+      "personality": "fatalistic",
+      "fears": [
+        "mirrors",
+        "the whispers in the vents"
+      ],
+      "secret": "was paid to keep the containment logs quiet",
+      "traits": [
+        "observant",
         "quiet"
       ],
       "spawnHint": "Flooded Sublevel"
-    },
-    {
-      "id": "npc-2026-12-18-2",
-      "name": "Roman Reyes",
-      "role": "engineer",
-      "personality": "hysterical",
-      "fears": [
-        "their own reflection",
-        "the dark"
-      ],
-      "secret": "made a deal with the entity in the Heart",
-      "traits": [
-        "brave",
-        "quiet"
-      ],
-      "spawnHint": "Memory Vault"
     }
   ],
   "locations": [
     {
-      "id": "loc-2026-12-18-0",
-      "name": "Flooded Sublevel",
+      "id": "loc-2026-12-19-0",
+      "name": "Containment Mezzanine",
       "atmosphere": "Emergency lights pulse like a slow heartbeat; the walls sweat condensation that never dries.",
       "hazards": [
-        "the Ancient One patrols this ring every few minutes",
-        "mimic zones: voices here are not who they claim to be"
+        "collapsing floor sections (slow movement required)",
+        "biohazard mist (health drain without a filter)"
       ]
     },
     {
-      "id": "loc-2026-12-18-1",
-      "name": "Chapel of Static",
-      "atmosphere": "Emergency lights pulse like a slow heartbeat; the walls sweat condensation that never dries.",
+      "id": "loc-2026-12-19-1",
+      "name": "Memory Vault",
+      "atmosphere": "Dust hangs motionless in the air, refusing to settle, as if time here has stopped.",
       "hazards": [
         "residual temporal discharge (sanity drains near the walls)",
-        "unstable lighting — the dark comes without warning"
+        "the Ancient One patrols this ring every few minutes"
       ]
     },
     {
-      "id": "loc-2026-12-18-2",
-      "name": "Memory Vault",
-      "atmosphere": "Emergency lights pulse like a slow heartbeat; the walls sweat condensation that never dries.",
+      "id": "loc-2026-12-19-2",
+      "name": "Old Boiler Room",
+      "atmosphere": "Every surface is covered in thin scratches — all at exactly eye height.",
       "hazards": [
-        "unstable lighting — the dark comes without warning",
-        "biohazard mist (health drain without a filter)"
+        "mimic zones: voices here are not who they claim to be",
+        "residual temporal discharge (sanity drains near the walls)"
       ]
     }
   ],
   "dialogue": [
-    "\"If you hear your own voice calling from the vents, do not answer it.\"",
-    "\"Day 52. The lights went out at 3:04 and never came back properly.\"",
+    "\"The doors only lock from the inside. Think about what that means.\"",
     "\"You shouldn't have come back here. It remembers you now.\"",
-    "\"I counted the screams last night. There were more than there are of us.\""
+    "\"I counted the screams last night. There were more than there are of us.\"",
+    "\"If you hear your own voice calling from the vents, do not answer it.\""
   ],
   "alienBehavior": "K'Thaal update: abandons chases after 20 seconds unless you look back.",
-  "storyBranch": "All the clocks reset to 3:04 AM. Something wants that moment to happen again."
+  "storyBranch": "The entity leaves a gift outside the safe room: a photograph of you, taken from behind, tonight."
 }
