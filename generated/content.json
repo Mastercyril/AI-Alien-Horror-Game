@@ -1,95 +1,95 @@
 {
   "build": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "generator": "scripts/daily-generate.mjs",
     "version": 2,
     "source": "deterministic daily generation (no external APIs)"
   },
   "npcs": [
     {
-      "id": "npc-2026-12-21-0",
-      "name": "Silas Reyes",
-      "role": "medic",
-      "personality": "devout",
+      "id": "npc-2026-12-22-0",
+      "name": "Ivy Voss",
+      "role": "cultist",
+      "personality": "sarcastic under pressure",
       "fears": [
         "the dark",
-        "their own reflection"
+        "enclosed spaces"
+      ],
+      "secret": "remembers a world where none of this happened",
+      "traits": [
+        "lucky",
+        "fast"
+      ],
+      "spawnHint": "Containment Mezzanine"
+    },
+    {
+      "id": "npc-2026-12-22-1",
+      "name": "Roman Voss",
+      "role": "cultist",
+      "personality": "unnervingly calm",
+      "fears": [
+        "the dark",
+        "being forgotten"
       ],
       "secret": "has the key to the east wing barricade",
       "traits": [
         "resilient",
-        "fast"
+        "lucky"
       ],
-      "spawnHint": "Garden of False Dawn"
+      "spawnHint": "Chapel of Static"
     },
     {
-      "id": "npc-2026-12-21-1",
-      "name": "Dahlia Ashford",
-      "role": "medic",
-      "personality": "coldly rational",
+      "id": "npc-2026-12-22-2",
+      "name": "Dahlia Voss",
+      "role": "scientist",
+      "personality": "paranoid but kind",
       "fears": [
-        "their own reflection",
-        "enclosed spaces"
-      ],
-      "secret": "has the key to the east wing barricade",
-      "traits": [
-        "observant",
-        "resilient"
-      ],
-      "spawnHint": "Garden of False Dawn"
-    },
-    {
-      "id": "npc-2026-12-21-2",
-      "name": "Rosa Petrov",
-      "role": "informant",
-      "personality": "obsessive",
-      "fears": [
-        "the whispers in the vents",
-        "mirrors"
+        "mirrors",
+        "the dark"
       ],
       "secret": "saw the Ancient One imitate a colleague",
       "traits": [
-        "observant",
-        "quiet"
+        "resilient",
+        "lucky"
       ],
-      "spawnHint": "Flooded Sublevel"
+      "spawnHint": "Garden of False Dawn"
     }
   ],
   "locations": [
     {
-      "id": "loc-2026-12-21-0",
-      "name": "The Whispering Stairwell",
-      "atmosphere": "Every surface is covered in thin scratches — all at exactly eye height.",
-      "hazards": [
-        "biohazard mist (health drain without a filter)",
-        "collapsing floor sections (slow movement required)"
-      ]
-    },
-    {
-      "id": "loc-2026-12-21-1",
-      "name": "Memory Vault",
-      "atmosphere": "A low drone vibrates through the floor. The air tastes of copper and old rain.",
-      "hazards": [
-        "mimic zones: voices here are not who they claim to be",
-        "residual temporal discharge (sanity drains near the walls)"
-      ]
-    },
-    {
-      "id": "loc-2026-12-21-2",
+      "id": "loc-2026-12-22-0",
       "name": "Observation Ward B",
       "atmosphere": "Bioluminescent mold traces the ceiling in patterns that almost form words.",
       "hazards": [
         "unstable lighting — the dark comes without warning",
         "mimic zones: voices here are not who they claim to be"
       ]
+    },
+    {
+      "id": "loc-2026-12-22-1",
+      "name": "Memory Vault",
+      "atmosphere": "Bioluminescent mold traces the ceiling in patterns that almost form words.",
+      "hazards": [
+        "the Ancient One patrols this ring every few minutes",
+        "unstable lighting — the dark comes without warning"
+      ]
+    },
+    {
+      "id": "loc-2026-12-22-2",
+      "name": "Old Boiler Room",
+      "atmosphere": "Every surface is covered in thin scratches — all at exactly eye height.",
+      "hazards": [
+        "biohazard mist (health drain without a filter)",
+        "residual temporal discharge (sanity drains near the walls)"
+      ]
     }
   ],
   "dialogue": [
-    "\"If you hear your own voice calling from the vents, do not answer it.\"",
-    "\"You shouldn't have come back here. It remembers you now.\"",
     "\"The doors only lock from the inside. Think about what that means.\"",
+    "\"I counted the screams last night. There were more than there are of us.\"",
+    "\"Don't trust the version of me that's kind. I've never been kind.\"",
     "\"Day 52. The lights went out at 3:04 and never came back properly.\""
   ],
-  "alienBehavior": "K'Thaal update: moves slower in the cold zones but sees farther.",
-  "storyBranch": "A survivor offers you a working radio — if you'll retrieve a locket from the Flooded Sublevel."
+  "alienBehavior": "K'Thaal update: abandons chases after 20 seconds unless you look back.",
+  "storyBranch": "The quarantine door is open for the first time. Nobody who enters has aged since."
 }
