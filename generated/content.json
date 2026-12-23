@@ -1,95 +1,95 @@
 {
   "build": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "generator": "scripts/daily-generate.mjs",
     "version": 2,
     "source": "deterministic daily generation (no external APIs)"
   },
   "npcs": [
     {
-      "id": "npc-2026-12-22-0",
-      "name": "Ivy Voss",
-      "role": "cultist",
-      "personality": "sarcastic under pressure",
-      "fears": [
-        "the dark",
-        "enclosed spaces"
-      ],
-      "secret": "remembers a world where none of this happened",
-      "traits": [
-        "lucky",
-        "fast"
-      ],
-      "spawnHint": "Containment Mezzanine"
-    },
-    {
-      "id": "npc-2026-12-22-1",
-      "name": "Roman Voss",
-      "role": "cultist",
-      "personality": "unnervingly calm",
-      "fears": [
-        "the dark",
-        "being forgotten"
-      ],
-      "secret": "has the key to the east wing barricade",
-      "traits": [
-        "resilient",
-        "lucky"
-      ],
-      "spawnHint": "Chapel of Static"
-    },
-    {
-      "id": "npc-2026-12-22-2",
-      "name": "Dahlia Voss",
-      "role": "scientist",
-      "personality": "paranoid but kind",
+      "id": "npc-2026-12-23-0",
+      "name": "Dahlia Cruz",
+      "role": "guard",
+      "personality": "hysterical",
       "fears": [
         "mirrors",
-        "the dark"
+        "enclosed spaces"
       ],
-      "secret": "saw the Ancient One imitate a colleague",
+      "secret": "made a deal with the entity in the Heart",
       "traits": [
-        "resilient",
+        "quiet",
         "lucky"
       ],
       "spawnHint": "Garden of False Dawn"
+    },
+    {
+      "id": "npc-2026-12-23-1",
+      "name": "Tobias Nakamura",
+      "role": "child",
+      "personality": "sarcastic under pressure",
+      "fears": [
+        "water",
+        "mirrors"
+      ],
+      "secret": "saw the Ancient One imitate a colleague",
+      "traits": [
+        "quiet",
+        "resilient"
+      ],
+      "spawnHint": "Old Boiler Room"
+    },
+    {
+      "id": "npc-2026-12-23-2",
+      "name": "Kade Okafor",
+      "role": "survivor",
+      "personality": "sarcastic under pressure",
+      "fears": [
+        "water",
+        "the sound of breathing"
+      ],
+      "secret": "knows a hidden route through the maintenance tunnels",
+      "traits": [
+        "resilient",
+        "fast"
+      ],
+      "spawnHint": "Memory Vault"
     }
   ],
   "locations": [
     {
-      "id": "loc-2026-12-22-0",
-      "name": "Observation Ward B",
-      "atmosphere": "Bioluminescent mold traces the ceiling in patterns that almost form words.",
+      "id": "loc-2026-12-23-0",
+      "name": "Quarantine Ring",
+      "atmosphere": "Every surface is covered in thin scratches — all at exactly eye height.",
+      "hazards": [
+        "the Ancient One patrols this ring every few minutes",
+        "residual temporal discharge (sanity drains near the walls)"
+      ]
+    },
+    {
+      "id": "loc-2026-12-23-1",
+      "name": "Garden of False Dawn",
+      "atmosphere": "A low drone vibrates through the floor. The air tastes of copper and old rain.",
       "hazards": [
         "unstable lighting — the dark comes without warning",
         "mimic zones: voices here are not who they claim to be"
       ]
     },
     {
-      "id": "loc-2026-12-22-1",
+      "id": "loc-2026-12-23-2",
       "name": "Memory Vault",
-      "atmosphere": "Bioluminescent mold traces the ceiling in patterns that almost form words.",
+      "atmosphere": "Dust hangs motionless in the air, refusing to settle, as if time here has stopped.",
       "hazards": [
-        "the Ancient One patrols this ring every few minutes",
-        "unstable lighting — the dark comes without warning"
-      ]
-    },
-    {
-      "id": "loc-2026-12-22-2",
-      "name": "Old Boiler Room",
-      "atmosphere": "Every surface is covered in thin scratches — all at exactly eye height.",
-      "hazards": [
-        "biohazard mist (health drain without a filter)",
-        "residual temporal discharge (sanity drains near the walls)"
+        "mimic zones: voices here are not who they claim to be",
+        "the Ancient One patrols this ring every few minutes"
       ]
     }
   ],
   "dialogue": [
-    "\"The doors only lock from the inside. Think about what that means.\"",
-    "\"I counted the screams last night. There were more than there are of us.\"",
-    "\"Don't trust the version of me that's kind. I've never been kind.\"",
-    "\"Day 52. The lights went out at 3:04 and never came back properly.\""
+    "\"You shouldn't have come back here. It remembers you now.\"",
+    "\"If you hear your own voice calling from the vents, do not answer it.\"",
+    "\"Day 52. The lights went out at 3:04 and never came back properly.\"",
+    "\"I counted the screams last night. There were more than there are of us.\""
   ],
-  "alienBehavior": "K'Thaal update: abandons chases after 20 seconds unless you look back.",
-  "storyBranch": "The quarantine door is open for the first time. Nobody who enters has aged since."
+  "alienBehavior": "K'Thaal update: has learned the locker routes; hiding spots shift value.",
+  "storyBranch": "A survivor offers you a working radio — if you'll retrieve a locket from the Flooded Sublevel."
 }
