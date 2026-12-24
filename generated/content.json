@@ -1,82 +1,82 @@
 {
   "build": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "generator": "scripts/daily-generate.mjs",
     "version": 2,
     "source": "deterministic daily generation (no external APIs)"
   },
   "npcs": [
     {
-      "id": "npc-2026-12-23-0",
-      "name": "Dahlia Cruz",
-      "role": "guard",
+      "id": "npc-2026-12-24-0",
+      "name": "Ivy Ashford",
+      "role": "engineer",
       "personality": "hysterical",
       "fears": [
-        "mirrors",
+        "being forgotten",
         "enclosed spaces"
       ],
-      "secret": "made a deal with the entity in the Heart",
+      "secret": "has the key to the east wing barricade",
       "traits": [
-        "quiet",
-        "lucky"
+        "observant",
+        "fast"
       ],
-      "spawnHint": "Garden of False Dawn"
+      "spawnHint": "Quarantine Ring"
     },
     {
-      "id": "npc-2026-12-23-1",
-      "name": "Tobias Nakamura",
-      "role": "child",
-      "personality": "sarcastic under pressure",
+      "id": "npc-2026-12-24-1",
+      "name": "Dahlia Ito",
+      "role": "cultist",
+      "personality": "unnervingly calm",
       "fears": [
-        "water",
-        "mirrors"
+        "the dark",
+        "enclosed spaces"
       ],
-      "secret": "saw the Ancient One imitate a colleague",
+      "secret": "has the key to the east wing barricade",
       "traits": [
-        "quiet",
-        "resilient"
+        "fast",
+        "observant"
       ],
-      "spawnHint": "Old Boiler Room"
+      "spawnHint": "The Whispering Stairwell"
     },
     {
-      "id": "npc-2026-12-23-2",
-      "name": "Kade Okafor",
-      "role": "survivor",
-      "personality": "sarcastic under pressure",
+      "id": "npc-2026-12-24-2",
+      "name": "Mira Ashford",
+      "role": "informant",
+      "personality": "devout",
       "fears": [
-        "water",
-        "the sound of breathing"
+        "their own reflection",
+        "the whispers in the vents"
       ],
-      "secret": "knows a hidden route through the maintenance tunnels",
+      "secret": "was paid to keep the containment logs quiet",
       "traits": [
         "resilient",
         "fast"
       ],
-      "spawnHint": "Memory Vault"
+      "spawnHint": "Quarantine Ring"
     }
   ],
   "locations": [
     {
-      "id": "loc-2026-12-23-0",
-      "name": "Quarantine Ring",
-      "atmosphere": "Every surface is covered in thin scratches — all at exactly eye height.",
-      "hazards": [
-        "the Ancient One patrols this ring every few minutes",
-        "residual temporal discharge (sanity drains near the walls)"
-      ]
-    },
-    {
-      "id": "loc-2026-12-23-1",
-      "name": "Garden of False Dawn",
-      "atmosphere": "A low drone vibrates through the floor. The air tastes of copper and old rain.",
+      "id": "loc-2026-12-24-0",
+      "name": "Observation Ward B",
+      "atmosphere": "Bioluminescent mold traces the ceiling in patterns that almost form words.",
       "hazards": [
         "unstable lighting — the dark comes without warning",
-        "mimic zones: voices here are not who they claim to be"
+        "biohazard mist (health drain without a filter)"
       ]
     },
     {
-      "id": "loc-2026-12-23-2",
-      "name": "Memory Vault",
+      "id": "loc-2026-12-24-1",
+      "name": "Chapel of Static",
+      "atmosphere": "Dust hangs motionless in the air, refusing to settle, as if time here has stopped.",
+      "hazards": [
+        "mimic zones: voices here are not who they claim to be",
+        "collapsing floor sections (slow movement required)"
+      ]
+    },
+    {
+      "id": "loc-2026-12-24-2",
+      "name": "The Sculpture Garden",
       "atmosphere": "Dust hangs motionless in the air, refusing to settle, as if time here has stopped.",
       "hazards": [
         "mimic zones: voices here are not who they claim to be",
@@ -85,11 +85,11 @@
     }
   ],
   "dialogue": [
-    "\"You shouldn't have come back here. It remembers you now.\"",
-    "\"If you hear your own voice calling from the vents, do not answer it.\"",
+    "\"The Heart isn't the source. It's the wound. Something else did the cutting.\"",
     "\"Day 52. The lights went out at 3:04 and never came back properly.\"",
-    "\"I counted the screams last night. There were more than there are of us.\""
+    "\"It wears faces. If you see someone you lost — run.\"",
+    "\"You shouldn't have come back here. It remembers you now.\""
   ],
-  "alienBehavior": "K'Thaal update: has learned the locker routes; hiding spots shift value.",
-  "storyBranch": "A survivor offers you a working radio — if you'll retrieve a locket from the Flooded Sublevel."
+  "alienBehavior": "K'Thaal update: moves slower in the cold zones but sees farther.",
+  "storyBranch": "A power fluctuation reveals a corridor that isn't on any map. It smells of your childhood home."
 }
