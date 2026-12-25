@@ -1,95 +1,95 @@
 {
   "build": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "generator": "scripts/daily-generate.mjs",
     "version": 2,
     "source": "deterministic daily generation (no external APIs)"
   },
   "npcs": [
     {
-      "id": "npc-2026-12-24-0",
-      "name": "Ivy Ashford",
-      "role": "engineer",
-      "personality": "hysterical",
+      "id": "npc-2026-12-25-0",
+      "name": "Sarah Mercer",
+      "role": "cultist",
+      "personality": "obsessive",
       "fears": [
         "being forgotten",
-        "enclosed spaces"
+        "their own reflection"
       ],
       "secret": "has the key to the east wing barricade",
       "traits": [
         "observant",
-        "fast"
+        "resilient"
       ],
-      "spawnHint": "Quarantine Ring"
+      "spawnHint": "Memory Vault"
     },
     {
-      "id": "npc-2026-12-24-1",
-      "name": "Dahlia Ito",
-      "role": "cultist",
-      "personality": "unnervingly calm",
+      "id": "npc-2026-12-25-1",
+      "name": "Marcus Ito",
+      "role": "survivor",
+      "personality": "fatalistic",
       "fears": [
-        "the dark",
-        "enclosed spaces"
+        "mirrors",
+        "water"
       ],
-      "secret": "has the key to the east wing barricade",
+      "secret": "made a deal with the entity in the Heart",
       "traits": [
         "fast",
-        "observant"
+        "brave"
       ],
-      "spawnHint": "The Whispering Stairwell"
+      "spawnHint": "Chapel of Static"
     },
     {
-      "id": "npc-2026-12-24-2",
-      "name": "Mira Ashford",
-      "role": "informant",
-      "personality": "devout",
+      "id": "npc-2026-12-25-2",
+      "name": "June Vance",
+      "role": "guard",
+      "personality": "fatalistic",
       "fears": [
-        "their own reflection",
-        "the whispers in the vents"
+        "the whispers in the vents",
+        "mirrors"
       ],
-      "secret": "was paid to keep the containment logs quiet",
+      "secret": "made a deal with the entity in the Heart",
       "traits": [
-        "resilient",
-        "fast"
+        "lucky",
+        "observant"
       ],
-      "spawnHint": "Quarantine Ring"
+      "spawnHint": "Containment Mezzanine"
     }
   ],
   "locations": [
     {
-      "id": "loc-2026-12-24-0",
-      "name": "Observation Ward B",
-      "atmosphere": "Bioluminescent mold traces the ceiling in patterns that almost form words.",
+      "id": "loc-2026-12-25-0",
+      "name": "Containment Mezzanine",
+      "atmosphere": "The temperature drops sharply. Your breath fogs. Something in the dark breathes with you.",
       "hazards": [
-        "unstable lighting — the dark comes without warning",
-        "biohazard mist (health drain without a filter)"
-      ]
-    },
-    {
-      "id": "loc-2026-12-24-1",
-      "name": "Chapel of Static",
-      "atmosphere": "Dust hangs motionless in the air, refusing to settle, as if time here has stopped.",
-      "hazards": [
-        "mimic zones: voices here are not who they claim to be",
+        "the Ancient One patrols this ring every few minutes",
         "collapsing floor sections (slow movement required)"
       ]
     },
     {
-      "id": "loc-2026-12-24-2",
-      "name": "The Sculpture Garden",
-      "atmosphere": "Dust hangs motionless in the air, refusing to settle, as if time here has stopped.",
+      "id": "loc-2026-12-25-1",
+      "name": "Observation Ward B",
+      "atmosphere": "Emergency lights pulse like a slow heartbeat; the walls sweat condensation that never dries.",
       "hazards": [
-        "mimic zones: voices here are not who they claim to be",
-        "the Ancient One patrols this ring every few minutes"
+        "residual temporal discharge (sanity drains near the walls)",
+        "unstable lighting — the dark comes without warning"
+      ]
+    },
+    {
+      "id": "loc-2026-12-25-2",
+      "name": "Flooded Sublevel",
+      "atmosphere": "Emergency lights pulse like a slow heartbeat; the walls sweat condensation that never dries.",
+      "hazards": [
+        "the Ancient One patrols this ring every few minutes",
+        "collapsing floor sections (slow movement required)"
       ]
     }
   ],
   "dialogue": [
     "\"The Heart isn't the source. It's the wound. Something else did the cutting.\"",
-    "\"Day 52. The lights went out at 3:04 and never came back properly.\"",
-    "\"It wears faces. If you see someone you lost — run.\"",
-    "\"You shouldn't have come back here. It remembers you now.\""
+    "\"Don't trust the version of me that's kind. I've never been kind.\"",
+    "\"The doors only lock from the inside. Think about what that means.\"",
+    "\"Day 52. The lights went out at 3:04 and never came back properly.\""
   ],
-  "alienBehavior": "K'Thaal update: moves slower in the cold zones but sees farther.",
-  "storyBranch": "A power fluctuation reveals a corridor that isn't on any map. It smells of your childhood home."
+  "alienBehavior": "K'Thaal update: is mimicking Sarah's voice near the chapel.",
+  "storyBranch": "A survivor offers you a working radio — if you'll retrieve a locket from the Flooded Sublevel."
 }
