@@ -1,95 +1,95 @@
 {
   "build": {
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "generator": "scripts/daily-generate.mjs",
     "version": 2,
     "source": "deterministic daily generation (no external APIs)"
   },
   "npcs": [
     {
-      "id": "npc-2026-12-27-0",
-      "name": "Elias Ashford",
-      "role": "survivor",
+      "id": "npc-2026-12-28-0",
+      "name": "Kade Petrov",
+      "role": "scientist",
+      "personality": "hysterical",
+      "fears": [
+        "mirrors",
+        "water"
+      ],
+      "secret": "has the key to the east wing barricade",
+      "traits": [
+        "resilient",
+        "quiet"
+      ],
+      "spawnHint": "Quarantine Ring"
+    },
+    {
+      "id": "npc-2026-12-28-1",
+      "name": "Tobias Ashford",
+      "role": "medic",
       "personality": "obsessive",
       "fears": [
         "their own reflection",
         "enclosed spaces"
       ],
-      "secret": "remembers a world where none of this happened",
+      "secret": "is slowly turning into something else",
       "traits": [
-        "quiet",
-        "brave"
+        "fast",
+        "observant"
       ],
-      "spawnHint": "Flooded Sublevel"
+      "spawnHint": "The Whispering Stairwell"
     },
     {
-      "id": "npc-2026-12-27-1",
-      "name": "Dahlia Hale",
-      "role": "survivor",
-      "personality": "devout",
+      "id": "npc-2026-12-28-2",
+      "name": "Mira Okafor",
+      "role": "engineer",
+      "personality": "hysterical",
       "fears": [
-        "the sound of breathing",
-        "the whispers in the vents"
+        "being forgotten",
+        "enclosed spaces"
       ],
       "secret": "was paid to keep the containment logs quiet",
       "traits": [
-        "quiet",
-        "fast"
-      ],
-      "spawnHint": "Containment Mezzanine"
-    },
-    {
-      "id": "npc-2026-12-27-2",
-      "name": "Roman Ashford",
-      "role": "medic",
-      "personality": "hysterical",
-      "fears": [
-        "the whispers in the vents",
-        "their own reflection"
-      ],
-      "secret": "is slowly turning into something else",
-      "traits": [
         "lucky",
-        "quiet"
+        "observant"
       ],
-      "spawnHint": "Chapel of Static"
+      "spawnHint": "The Whispering Stairwell"
     }
   ],
   "locations": [
     {
-      "id": "loc-2026-12-27-0",
-      "name": "Chapel of Static",
-      "atmosphere": "Bioluminescent mold traces the ceiling in patterns that almost form words.",
+      "id": "loc-2026-12-28-0",
+      "name": "Garden of False Dawn",
+      "atmosphere": "A low drone vibrates through the floor. The air tastes of copper and old rain.",
+      "hazards": [
+        "the Ancient One patrols this ring every few minutes",
+        "residual temporal discharge (sanity drains near the walls)"
+      ]
+    },
+    {
+      "id": "loc-2026-12-28-1",
+      "name": "Flooded Sublevel",
+      "atmosphere": "A low drone vibrates through the floor. The air tastes of copper and old rain.",
       "hazards": [
         "unstable lighting — the dark comes without warning",
-        "biohazard mist (health drain without a filter)"
+        "collapsing floor sections (slow movement required)"
       ]
     },
     {
-      "id": "loc-2026-12-27-1",
-      "name": "Containment Mezzanine",
+      "id": "loc-2026-12-28-2",
+      "name": "The Sculpture Garden",
       "atmosphere": "Every surface is covered in thin scratches — all at exactly eye height.",
       "hazards": [
-        "collapsing floor sections (slow movement required)",
-        "residual temporal discharge (sanity drains near the walls)"
-      ]
-    },
-    {
-      "id": "loc-2026-12-27-2",
-      "name": "Memory Vault",
-      "atmosphere": "The temperature drops sharply. Your breath fogs. Something in the dark breathes with you.",
-      "hazards": [
-        "mimic zones: voices here are not who they claim to be",
-        "residual temporal discharge (sanity drains near the walls)"
+        "the Ancient One patrols this ring every few minutes",
+        "mimic zones: voices here are not who they claim to be"
       ]
     }
   ],
   "dialogue": [
     "\"You shouldn't have come back here. It remembers you now.\"",
-    "\"If you hear your own voice calling from the vents, do not answer it.\"",
-    "\"Don't trust the version of me that's kind. I've never been kind.\"",
+    "\"It wears faces. If you see someone you lost — run.\"",
+    "\"Day 52. The lights went out at 3:04 and never came back properly.\"",
     "\"I counted the screams last night. There were more than there are of us.\""
   ],
-  "alienBehavior": "K'Thaal update: hunts by sound tonight — sprinting is suicide.",
-  "storyBranch": "A survivor offers you a working radio — if you'll retrieve a locket from the Flooded Sublevel."
+  "alienBehavior": "K'Thaal update: patrols in counter-clockwise loops, faster after each kill.",
+  "storyBranch": "All the clocks reset to 3:04 AM. Something wants that moment to happen again."
 }
