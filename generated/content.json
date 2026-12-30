@@ -1,95 +1,95 @@
 {
   "build": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "generator": "scripts/daily-generate.mjs",
     "version": 2,
     "source": "deterministic daily generation (no external APIs)"
   },
   "npcs": [
     {
-      "id": "npc-2026-12-29-0",
-      "name": "Marcus Cruz",
-      "role": "guard",
-      "personality": "devout",
+      "id": "npc-2026-12-30-0",
+      "name": "Ivy Petrov",
+      "role": "survivor",
+      "personality": "obsessive",
       "fears": [
-        "the sound of breathing",
-        "enclosed spaces"
+        "the whispers in the vents",
+        "their own reflection"
       ],
-      "secret": "is slowly turning into something else",
-      "traits": [
-        "quiet",
-        "fast"
-      ],
-      "spawnHint": "Quarantine Ring"
-    },
-    {
-      "id": "npc-2026-12-29-1",
-      "name": "June Mercer",
-      "role": "informant",
-      "personality": "fatalistic",
-      "fears": [
-        "enclosed spaces",
-        "water"
-      ],
-      "secret": "saw the Ancient One imitate a colleague",
-      "traits": [
-        "observant",
-        "fast"
-      ],
-      "spawnHint": "Containment Mezzanine"
-    },
-    {
-      "id": "npc-2026-12-29-2",
-      "name": "Tobias Hale",
-      "role": "child",
-      "personality": "paranoid but kind",
-      "fears": [
-        "the sound of breathing",
-        "the whispers in the vents"
-      ],
-      "secret": "has the key to the east wing barricade",
+      "secret": "was paid to keep the containment logs quiet",
       "traits": [
         "fast",
         "observant"
       ],
-      "spawnHint": "The Whispering Stairwell"
+      "spawnHint": "Quarantine Ring"
+    },
+    {
+      "id": "npc-2026-12-30-1",
+      "name": "Silas Voss",
+      "role": "survivor",
+      "personality": "coldly rational",
+      "fears": [
+        "the dark",
+        "mirrors"
+      ],
+      "secret": "is slowly turning into something else",
+      "traits": [
+        "lucky",
+        "quiet"
+      ],
+      "spawnHint": "Garden of False Dawn"
+    },
+    {
+      "id": "npc-2026-12-30-2",
+      "name": "Marcus Lindqvist",
+      "role": "engineer",
+      "personality": "fatalistic",
+      "fears": [
+        "mirrors",
+        "enclosed spaces"
+      ],
+      "secret": "is slowly turning into something else",
+      "traits": [
+        "resilient",
+        "brave"
+      ],
+      "spawnHint": "Flooded Sublevel"
     }
   ],
   "locations": [
     {
-      "id": "loc-2026-12-29-0",
+      "id": "loc-2026-12-30-0",
       "name": "The Whispering Stairwell",
+      "atmosphere": "Every surface is covered in thin scratches — all at exactly eye height.",
+      "hazards": [
+        "residual temporal discharge (sanity drains near the walls)",
+        "collapsing floor sections (slow movement required)"
+      ]
+    },
+    {
+      "id": "loc-2026-12-30-1",
+      "name": "Garden of False Dawn",
       "atmosphere": "Emergency lights pulse like a slow heartbeat; the walls sweat condensation that never dries.",
       "hazards": [
         "biohazard mist (health drain without a filter)",
-        "mimic zones: voices here are not who they claim to be"
+        "the Ancient One patrols this ring every few minutes"
       ]
     },
     {
-      "id": "loc-2026-12-29-1",
-      "name": "Memory Vault",
+      "id": "loc-2026-12-30-2",
+      "name": "Quarantine Ring",
       "atmosphere": "The temperature drops sharply. Your breath fogs. Something in the dark breathes with you.",
       "hazards": [
         "unstable lighting — the dark comes without warning",
-        "residual temporal discharge (sanity drains near the walls)"
-      ]
-    },
-    {
-      "id": "loc-2026-12-29-2",
-      "name": "Quarantine Ring",
-      "atmosphere": "Bioluminescent mold traces the ceiling in patterns that almost form words.",
-      "hazards": [
-        "residual temporal discharge (sanity drains near the walls)",
-        "the Ancient One patrols this ring every few minutes"
+        "mimic zones: voices here are not who they claim to be"
       ]
     }
   ],
   "dialogue": [
-    "\"You shouldn't have come back here. It remembers you now.\"",
+    "\"It wears faces. If you see someone you lost — run.\"",
+    "\"If you hear your own voice calling from the vents, do not answer it.\"",
     "\"The doors only lock from the inside. Think about what that means.\"",
-    "\"The Heart isn't the source. It's the wound. Something else did the cutting.\"",
-    "\"I counted the screams last night. There were more than there are of us.\""
+    "\"You shouldn't have come back here. It remembers you now.\""
   ],
-  "alienBehavior": "K'Thaal update: abandons chases after 20 seconds unless you look back.",
-  "storyBranch": "A survivor offers you a working radio — if you'll retrieve a locket from the Flooded Sublevel."
+  "alienBehavior": "K'Thaal update: hunts by sound tonight — sprinting is suicide.",
+  "storyBranch": "All the clocks reset to 3:04 AM. Something wants that moment to happen again."
 }
