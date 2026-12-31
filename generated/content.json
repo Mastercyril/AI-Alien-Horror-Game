@@ -1,95 +1,95 @@
 {
   "build": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "generator": "scripts/daily-generate.mjs",
     "version": 2,
     "source": "deterministic daily generation (no external APIs)"
   },
   "npcs": [
     {
-      "id": "npc-2026-12-30-0",
-      "name": "Ivy Petrov",
-      "role": "survivor",
-      "personality": "obsessive",
+      "id": "npc-2026-12-31-0",
+      "name": "Dahlia Okafor",
+      "role": "guard",
+      "personality": "unnervingly calm",
       "fears": [
-        "the whispers in the vents",
-        "their own reflection"
+        "their own reflection",
+        "the sound of breathing"
       ],
-      "secret": "was paid to keep the containment logs quiet",
+      "secret": "has the key to the east wing barricade",
       "traits": [
         "fast",
-        "observant"
+        "resilient"
       ],
-      "spawnHint": "Quarantine Ring"
+      "spawnHint": "Old Boiler Room"
     },
     {
-      "id": "npc-2026-12-30-1",
-      "name": "Silas Voss",
-      "role": "survivor",
-      "personality": "coldly rational",
+      "id": "npc-2026-12-31-1",
+      "name": "Nadia Voss",
+      "role": "scientist",
+      "personality": "hysterical",
       "fears": [
-        "the dark",
-        "mirrors"
+        "being forgotten",
+        "the whispers in the vents"
       ],
-      "secret": "is slowly turning into something else",
+      "secret": "remembers a world where none of this happened",
       "traits": [
         "lucky",
-        "quiet"
+        "fast"
       ],
-      "spawnHint": "Garden of False Dawn"
+      "spawnHint": "Observation Ward B"
     },
     {
-      "id": "npc-2026-12-30-2",
-      "name": "Marcus Lindqvist",
-      "role": "engineer",
-      "personality": "fatalistic",
+      "id": "npc-2026-12-31-2",
+      "name": "Mira Lindqvist",
+      "role": "medic",
+      "personality": "unnervingly calm",
       "fears": [
         "mirrors",
-        "enclosed spaces"
+        "water"
       ],
-      "secret": "is slowly turning into something else",
+      "secret": "has the key to the east wing barricade",
       "traits": [
-        "resilient",
-        "brave"
+        "observant",
+        "fast"
       ],
-      "spawnHint": "Flooded Sublevel"
+      "spawnHint": "The Sculpture Garden"
     }
   ],
   "locations": [
     {
-      "id": "loc-2026-12-30-0",
-      "name": "The Whispering Stairwell",
-      "atmosphere": "Every surface is covered in thin scratches — all at exactly eye height.",
+      "id": "loc-2026-12-31-0",
+      "name": "Containment Mezzanine",
+      "atmosphere": "Bioluminescent mold traces the ceiling in patterns that almost form words.",
       "hazards": [
         "residual temporal discharge (sanity drains near the walls)",
-        "collapsing floor sections (slow movement required)"
+        "biohazard mist (health drain without a filter)"
       ]
     },
     {
-      "id": "loc-2026-12-30-1",
-      "name": "Garden of False Dawn",
-      "atmosphere": "Emergency lights pulse like a slow heartbeat; the walls sweat condensation that never dries.",
-      "hazards": [
-        "biohazard mist (health drain without a filter)",
-        "the Ancient One patrols this ring every few minutes"
-      ]
-    },
-    {
-      "id": "loc-2026-12-30-2",
-      "name": "Quarantine Ring",
-      "atmosphere": "The temperature drops sharply. Your breath fogs. Something in the dark breathes with you.",
+      "id": "loc-2026-12-31-1",
+      "name": "Flooded Sublevel",
+      "atmosphere": "A low drone vibrates through the floor. The air tastes of copper and old rain.",
       "hazards": [
         "unstable lighting — the dark comes without warning",
+        "residual temporal discharge (sanity drains near the walls)"
+      ]
+    },
+    {
+      "id": "loc-2026-12-31-2",
+      "name": "Old Boiler Room",
+      "atmosphere": "Dust hangs motionless in the air, refusing to settle, as if time here has stopped.",
+      "hazards": [
+        "the Ancient One patrols this ring every few minutes",
         "mimic zones: voices here are not who they claim to be"
       ]
     }
   ],
   "dialogue": [
-    "\"It wears faces. If you see someone you lost — run.\"",
-    "\"If you hear your own voice calling from the vents, do not answer it.\"",
-    "\"The doors only lock from the inside. Think about what that means.\"",
-    "\"You shouldn't have come back here. It remembers you now.\""
+    "\"You shouldn't have come back here. It remembers you now.\"",
+    "\"I counted the screams last night. There were more than there are of us.\"",
+    "\"The Heart isn't the source. It's the wound. Something else did the cutting.\"",
+    "\"Day 52. The lights went out at 3:04 and never came back properly.\""
   ],
-  "alienBehavior": "K'Thaal update: hunts by sound tonight — sprinting is suicide.",
-  "storyBranch": "All the clocks reset to 3:04 AM. Something wants that moment to happen again."
+  "alienBehavior": "K'Thaal update: has learned the locker routes; hiding spots shift value.",
+  "storyBranch": "A power fluctuation reveals a corridor that isn't on any map. It smells of your childhood home."
 }
