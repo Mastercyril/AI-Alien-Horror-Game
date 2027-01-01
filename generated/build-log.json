@@ -262,5 +262,11 @@
     "npcs": 3,
     "locations": 3,
     "dialogue": 4
+  },
+  {
+    "date": "2027-01-01",
+    "npcs": 3,
+    "locations": 3,
+    "dialogue": 4
   }
 ]
